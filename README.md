@@ -11,7 +11,7 @@ wpa2first changes one branch in the driver so that it discards the WPA half inst
 ## Install
 
 1. Install wpa2psp.
-2. Build this with `nix build`, and copy `result/seplugins/wpa2first.prx` to `ms0:/seplugins/`.
+2. Download `wpa2first.prx` from the [latest release](https://github.com/kubukoz/psp-wpa2first/releases/latest) and copy it to `ms0:/seplugins/`. To build it yourself, run `nix build` and use `result/seplugins/wpa2first.prx`.
 3. Have both lines in `ms0:/seplugins/vsh.txt` (main menu) and `ms0:/seplugins/game.txt` (games):
 
    ```
