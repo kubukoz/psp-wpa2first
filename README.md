@@ -29,3 +29,7 @@ If the PSP misbehaves, hold R while turning it on and disable the plugin in the 
 - Only RAM is changed, never the flash. The plugin looks for the exact instructions it expects, and does nothing if they aren't there exactly once.
 - Networks that offer only WPA or only WPA2 should be unaffected by the changed branch.
 - The flake builds on Apple Silicon Macs only. Elsewhere, `make` should work with [pspdev](https://github.com/pspdev/pspdev) installed.
+
+## Licence
+
+Copyright 2026 Jakub Kozłowski. Licensed under the [Apache License 2.0](LICENSE).
